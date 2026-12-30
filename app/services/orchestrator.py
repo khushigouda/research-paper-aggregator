@@ -85,5 +85,5 @@ class PipelineOrchestrator:
 if __name__ == "__main__":
     # Test execution simulating a user setting up a "1 year" target window on "Quantum Computing"
     engine = PipelineOrchestrator()
-    results = engine.run_pipeline(query="Quantum Computing", time_range="1 year", per_source_limit=3)
+    results = engine.run_pipeline(query="Machine Learning", time_range="1 year", per_source_limit=3)
     print(f"\nPipeline run completed successfully. Ingested profiles: {results}")
