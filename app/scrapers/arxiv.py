@@ -131,6 +131,6 @@ class ArXivScraper:
 if __name__ == "__main__":
     scraper = ArXivScraper()
     print("Testing arXiv Scraper...")
-    results = scraper.fetch_papers(query="quantum computing", limit=2)
+    results = scraper.fetch_papers(query="Machine Learning", limit=2)
     for paper in results:
         print(f"\n[ID: {paper.source_id}] {paper.title}")
