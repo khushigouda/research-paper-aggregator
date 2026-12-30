@@ -122,7 +122,7 @@ class PubMedScraper:
 if __name__ == "__main__":
     scraper = PubMedScraper()
     print("Testing PubMed Scraper module...")
-    results = scraper.fetch_papers(query="cancer immunotherapy", limit=2)
+    results = scraper.fetch_papers(query="Machine Learning", limit=2)
     for paper in results:
         print(f"\n[ID: {paper.source_id}] {paper.title}")
         print(f"URL: {paper.pdf_url}")
